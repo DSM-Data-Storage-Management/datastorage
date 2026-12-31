@@ -18,4 +18,4 @@ ISO 9001 & ISO 27001 accredited records management provider in Limerick, Ireland
 ## Contact
 - **Address:** Unit 2c, Annacotty Business Park, Co. Limerick, V94 H6A0
 - **Phone:** +353 61 332 206
-- **Email:** datastoragemanagement1@gmail.com
+- **Email:** info@dsm.ie
